@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amanaymen4-stack.github.io/circle-electrical/sitemap.xml
